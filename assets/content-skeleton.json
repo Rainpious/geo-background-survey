@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "project": "填写项目或坐标目标名",
+    "header": "地质背景调查",
+    "title": "地质背景调查报告",
+    "report_type": "公开资料调查",
+    "cutoff_date": "YYYY-MM-DD",
+    "date": "YYYY-MM-DD",
+    "version": "v1.0",
+    "author": ""
+  },
+  "summary": {
+    "abstract": "",
+    "keywords": [],
+    "judgments": [],
+    "scope": ""
+  },
+  "blocks": []
+}

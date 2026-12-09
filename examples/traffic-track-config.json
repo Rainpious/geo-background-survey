@@ -1,0 +1,48 @@
+{
+  "title": "测区交通位置图",
+  "subtitle": "坐标来源、DEM 版本及 OSM 日期按项目填写",
+  "font_file": "../fonts/NotoSansCJKsc-Regular.otf",
+  "palette": "../styles/dehua-traffic-bluegray-profile-v1.0.json",
+  "dem": "dem.tif",
+  "tracks_csv": "tracks.csv",
+  "columns": [
+    "line",
+    "lon",
+    "lat"
+  ],
+  "osm_ways": "osm_roads_places.json",
+  "osm_water": "water.osm",
+  "distance_anchors": {},
+  "distance_caption": "",
+  "access_caption": "填写有来源的进场说明",
+  "credits": [
+    "按实际来源署名",
+    "航迹外缘表示作业覆盖范围"
+  ],
+  "region": {
+    "bounds": [
+      118.1,
+      25.65,
+      118.4,
+      26
+    ],
+    "title": "区域位置",
+    "scale_km": 5,
+    "labels": []
+  },
+  "detail": {
+    "bounds": [
+      118.23,
+      25.78,
+      118.29,
+      25.84
+    ],
+    "title": "近区位置",
+    "scale_km": 1,
+    "labels": []
+  },
+  "elevation_range_m": [
+    0,
+    1200
+  ]
+}

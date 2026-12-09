@@ -1,0 +1,14 @@
+{
+  "profile": "twohills-review-v1",
+  "page_mm": [210, 297],
+  "margins_mm": {"top": 42, "bottom": 25, "left": 28, "right": 25},
+  "header_mm": 10,
+  "footer_mm": 13,
+  "fonts": {"body": "宋体", "heading": "黑体", "cover": "宋体"},
+  "points": {"title": 22, "subtitle": 18, "cover_other": 14, "front_heading": 16, "h1": 16, "h2": 14, "h3": 12, "body": 10.5, "table": 9, "caption": 10.5, "source": 9, "header": 8, "footer": 9},
+  "spacing_pt": {"body_line": 21, "body_after": 7, "h1_before": 20, "h1_after": 12, "h2_before": 14, "h2_after": 8, "table_line": 15},
+  "toc": {"font": "宋体", "size_pt": 10.5, "line_pt": 21, "chapter_before_pt": 4, "section_indent_pt": 12, "title_before_pt": 0, "title_after_pt": 4},
+  "logo_width_mm": 43,
+  "table_header_fill": "EAF1F7",
+  "table_rule_color": "A6B8C8"
+}

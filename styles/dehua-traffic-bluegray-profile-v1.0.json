@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "style_id": "dehua-traffic-bluegray",
+  "version": "1.0",
+  "status": "alternative",
+  "selected_on": "2026-11-18",
+  "palette": {
+    "source": "德化县北部航磁测区交通位置图（蓝灰版）",
+    "colors_low_to_high": [
+      "#EDEDDB",
+      "#CFDAC4"
+    ],
+    "control_positions": [
+      0,
+      1
+    ],
+    "rgb_float_low_to_high": [
+      [
+        0.93,
+        0.93,
+        0.86
+      ],
+      [
+        0.81,
+        0.855,
+        0.77
+      ]
+    ],
+    "interpolation": "continuous_linear_RGB",
+    "gamma": 1.0
+  },
+  "normalization": {
+    "mode": "fixed_elevation_range",
+    "range_m": [
+      400,
+      1550
+    ],
+    "clip": true
+  },
+  "hillshade": {
+    "algorithm": "matplotlib.colors.LightSource.hillshade",
+    "azimuth_deg": 310,
+    "altitude_deg": 44,
+    "vertical_exaggeration": 1,
+    "blend": "clip(rgb + (hillshade - 0.52) * 0.145, 0, 1)"
+  },
+  "reference_render": {
+    "source": "Copernicus DEM GLO-30 DSM",
+    "crs": "EPSG:3857",
+    "resampling": "bilinear",
+    "columns_per_panel": 900,
+    "rows": "round(columns * projected_height / projected_width)",
+    "hillshade_dx_dy": "projected width / columns and height / rows, in map metres",
+    "detail_road_width_multiplier": 1.24,
+    "survey_fill_rgba": [
+      0.37,
+      0.43,
+      0.47,
+      0.08
+    ]
+  },
+  "roles": {
+    "terrain_low": {
+      "label": "地形低端",
+      "hex": "#EDEDDB",
+      "rgb": [
+        237,
+        237,
+        219
+      ],
+      "usage": "400 m"
+    },
+    "terrain_high": {
+      "label": "地形高端",
+      "hex": "#CFDAC4",
+      "rgb": [
+        207,
+        218,
+        196
+      ],
+      "usage": "1550 m"
+    },
+    "motorway": {
+      "label": "高速公路",
+      "hex": "#965022",
+      "rgb": [
+        150,
+        80,
+        34
+      ],
+      "usage": "1.25 pt"
+    },
+    "main_road": {
+      "label": "主要公路",
+      "hex": "#C17A19",
+      "rgb": [
+        193,
+        122,
+        25
+      ],
+      "usage": "0.95 pt"
+    },
+    "other_road": {
+      "label": "其他道路",
+      "hex": "#998C76",
+      "rgb": [
+        153,
+        140,
+        118
+      ],
+      "usage": "0.52 pt"
+    },
+    "river": {
+      "label": "河流",
+      "hex": "#3C839F",
+      "rgb": [
+        60,
+        131,
+        159
+      ],
+      "usage": "0.85 pt"
+    },
+    "reservoir": {
+      "label": "水库面",
+      "hex": "#A1C8D3",
+      "rgb": [
+        161,
+        200,
+        211
+      ],
+      "usage": "水面填色"
+    },
+    "survey_edge": {
+      "label": "工作区外缘",
+      "hex": "#344653",
+      "rgb": [
+        52,
+        70,
+        83
+      ],
+      "usage": "1.8 pt"
+    },
+    "survey_line": {
+      "label": "实测航线",
+      "hex": "#576575",
+      "rgb": [
+        87,
+        101,
+        117
+      ],
+      "usage": "0.60 pt"
+    },
+    "survey_fill": {
+      "label": "工作区底色",
+      "hex": "#5E6E78",
+      "rgb": [
+        94,
+        110,
+        120
+      ],
+      "usage": "8% 不透明度"
+    },
+    "paper": {
+      "label": "图纸",
+      "hex": "#FCFBF7",
+      "rgb": [
+        252,
+        251,
+        247
+      ],
+      "usage": "背景"
+    },
+    "title": {
+      "label": "标题与指北针",
+      "hex": "#233E42",
+      "rgb": [
+        35,
+        62,
+        66
+      ],
+      "usage": "深色文字"
+    },
+    "label": {
+      "label": "地名注记",
+      "hex": "#25383A",
+      "rgb": [
+        37,
+        56,
+        58
+      ],
+      "usage": "地名"
+    },
+    "halo": {
+      "label": "注记描边",
+      "hex": "#FAF9EF",
+      "rgb": [
+        250,
+        249,
+        239
+      ],
+      "usage": "2.4 pt"
+    },
+    "inset_extent": {
+      "label": "放大范围",
+      "hex": "#576B71",
+      "rgb": [
+        87,
+        107,
+        113
+      ],
+      "usage": "0.95 pt 虚线"
+    },
+    "subtitle": {
+      "label": "副标题",
+      "hex": "#526968",
+      "rgb": [
+        82,
+        105,
+        104
+      ],
+      "usage": "行政区"
+    },
+    "frame": {
+      "label": "图框",
+      "hex": "#7E8B82",
+      "rgb": [
+        126,
+        139,
+        130
+      ],
+      "usage": "0.7 pt"
+    },
+    "header_rule": {
+      "label": "顶部分隔线",
+      "hex": "#8E9A90",
+      "rgb": [
+        142,
+        154,
+        144
+      ],
+      "usage": "0.65 pt"
+    },
+    "footer_rule": {
+      "label": "底部分隔线",
+      "hex": "#A3ADA2",
+      "rgb": [
+        163,
+        173,
+        162
+      ],
+      "usage": "0.6 pt"
+    },
+    "scale_light": {
+      "label": "比例尺浅段",
+      "hex": "#FAFAFA",
+      "rgb": [
+        250,
+        250,
+        250
+      ],
+      "usage": "配深色分段"
+    }
+  }
+}

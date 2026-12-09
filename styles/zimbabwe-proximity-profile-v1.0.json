@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "style_id": "zimbabwe-proximity-continuous-g1",
+  "status": "user_selected_default",
+  "selected_on": "2026-11-07",
+  "palette": {
+    "source": "GRID-Arendal / cpt-city arendal/zimbabwe-proximity",
+    "source_url": "https://phillips.shef.ac.uk/pub/cpt-city/arendal/zimbabwe-proximity",
+    "source_cpt": "来源/zimbabwe-proximity-original.cpt",
+    "source_sha256": "67f648f9c912283c7f505f8ba692453b289537662a847cf6c820f37315a3ab19",
+    "license": "Attribution and linkback requested; see 来源/sources.json",
+    "attribution": "GRID-Arendal, 2014; retain source link and cartographer/designer credit for publication",
+    "direction": "original_green_yellow_brown_white_or_gray; brightness_nonmonotonic",
+    "colors_low_to_high": [
+      "#BADA8B",
+      "#E7EA9B",
+      "#FEF3B5",
+      "#F6D796",
+      "#CDA477",
+      "#BB9069",
+      "#E1E1E1"
+    ],
+    "control_positions": [
+      0.0,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.5,
+      0.6666666666666666,
+      0.8333333333333334,
+      1.0
+    ],
+    "interpolation": "continuous_linear_RGB",
+    "gamma": 1.0,
+    "mapping": "u=clip((z-zmin)/(zmax-zmin),0,1); color=palette(u**1.0)",
+    "constant_elevation_mapping": "if zmax equals zmin, set u=0.5; label constant elevation"
+  },
+  "normalization": {
+    "mode": "per_crop_valid_minmax",
+    "exclude_nodata": true,
+    "percentile_clipping": false,
+    "note": "For absolute elevation comparison, explicitly use a common range for the compared maps.",
+    "empty_input": "do not render; report no valid pixels"
+  },
+  "hillshade": {
+    "algorithm": "matplotlib.colors.LightSource.hillshade",
+    "azimuth_deg": 315,
+    "altitude_deg": 45,
+    "vertical_exaggeration": 1,
+    "blend": "RGB * (0.75 + 0.25 * hillshade)",
+    "horizontal_and_vertical_units": "metres; verify source units before rendering"
+  },
+  "nodata": {
+    "alpha": 0
+  },
+  "legend": {
+    "show_actual_elevations": true,
+    "unit": "m after source-unit verification"
+  },
+  "integration": {
+    "state": "library_asset_only; report_workflow_not_modified",
+    "canonical_owner": "this versioned library profile; global default selection is ../defaults.json",
+    "resolution": "chosen per project; 75 m is preview only"
+  },
+  "version": "1.0"
+}
